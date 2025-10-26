@@ -1,16 +1,35 @@
-# React + Vite
+# To-Do List
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+โปรเจคนี้เป็นระบบทดสอบที่สร้างด้วย React Framework ตามเงื่อนไขที่กำหนด
+ภายในโปรเจคมีการจัดการ State และข้อมูลด้วย Local Storage และสามารถใช้งานได้ทันที
 
-Currently, two official plugins are available:
+## วิธีรันโปรเจค
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+1. Clone โปรเจคลงเครื่อง
+```bash
+    git clone https://github.com/Phenphet/To-Do-list-example
+```
+2. เข้าโฟลเดอร์โปรเจค
+```bash
+    cd To-Do-list-example
+```
+3. ติดตั้ง dependencies
+```bash
+    npm install
+```
+4. รันโปรเจค
+```bash
+    npm run dev
+```
 
-## React Compiler
+## เทคโนโลยีที่ใช้
+- React + Vite
+- TailwindCSS (ตกแต่ง UI)
+- headlessui (Dialog)
+- sweetalert2 (ใช้สำหรับการโต้ตอบกับผู้ใช้งาน)
+- LocalStorage สำหรับจำลอง Data Persistence
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## หมายเหตุ
+โปรเจคถูกตั้งเป็น Public Repository เพื่อให้ผู้ตรวจสอบสามารถเข้าถึงได้
+และได้จัดทำ README อธิบายขั้นตอนการติดตั้งและการใช้งานเรียบร้อยแล้ว
