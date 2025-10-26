@@ -7,7 +7,7 @@
 
 1. Clone โปรเจคลงเครื่อง
 ```bash
-    git clone https://github.com/Phenphet/To-Do-list-example
+    git clone https://github.com/Phenphet/To-Do-list-example.git
 ```
 2. เข้าโฟลเดอร์โปรเจค
 ```bash
